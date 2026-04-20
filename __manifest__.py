@@ -14,7 +14,7 @@
     'website': 'https://www.yourwebsite.com',
     'license': 'LGPL-3',              # LGPL-3 | OPL-1 | AGPL-3
 
-    'depends': ['sale'],
+    'depends': ['sale', 'sale_management'],
 
     'data': [
         'reports/sale_report_action.xml',
