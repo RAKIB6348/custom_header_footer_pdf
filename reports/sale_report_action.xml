@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="custom_sale_header_footer_report" model="ir.actions.report">
+        <field name="name">Header Footer</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">custom_header_footer_pdf.sale_order_header_footer</field>
+        <field name="report_file">custom_header_footer_pdf.sale_order_header_footer</field>
+        <field name="print_report_name">'Header Footer - %s' % (object.name).replace('/', '')</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>
